@@ -1,0 +1,5 @@
+What is Devops?
+
+Devops is a methodology for collaboration with development or engineering and operations. It provides a means for quickly and efficiently taking code or builds and releasing into prod or staging environments. Code will be written in such a manner that it works in every environment as it has to be released and deployed by devops in staging or even QA environments before going into production. This puts specific controls around how code is evaluated and approved (peer reviews) before being merged to the main or develop branch. This improves release cadence and quality of code while also versioning infrastructure as code to match software and hardware requirements. In addition to this, security can also be addressed early in the development lifecycle. 
+
+CI/CD pipelines and jobs are used for building and deploying releases, but this is also where static code analysis tools can be used to ensure no secrets or credentials are in any code and that best practices are adhered to for the given language. 
